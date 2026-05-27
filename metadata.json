@@ -1,0 +1,6 @@
+{
+  "name": "Cetacea",
+  "description": "바다의 거인들: 크기별로 보는 고래의 세계. 크기별 고래 도감 및 상세 정보 탐색기",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
